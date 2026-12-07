@@ -1,0 +1,11 @@
+geography_level,stage,candidate,model_family,params,k,min_cluster_size,valid_size,silhouette,davies_bouldin,calinski_harabasz,balanced_score,delta_silhouette,delta_balanced_score
+Zip,Before Tuning (Baseline),KMeans_k3_ninit5,KMeans,"k=3, n_init=5",3,265,True,0.26332119993145603,1.3059764058520964,453.7163791478522,0.7417478331909151,0.0,0.0
+Zip,After Tuning (Best Selected),MiniBatchKMeans_k2_b256,MiniBatchKMeans,"k=2, batch_size=256",2,354,True,0.41920976159445517,1.283672464910497,520.4095003066076,0.8298807971655481,0.15588856166299914,0.088132963974633
+City/Town,Before Tuning (Baseline),KMeans_k3_ninit5,KMeans,"k=3, n_init=5",3,299,True,0.27920912193170083,1.221464761916847,847.4710733042438,0.7935566463045627,0.0,0.0
+City/Town,After Tuning (Best Selected),GMM_k2_tied,GMM,"k=2, cov=tied",2,318,True,0.54708334297559,1.0599910806943627,943.8217826717074,0.957092825380794,0.2678742210438892,0.1635361790762313
+County,Before Tuning (Baseline),KMeans_k3_ninit5,KMeans,"k=3, n_init=5",3,7,True,0.2567822378186653,1.326125252379225,15.839186319832816,0.5706577655198039,0.0,0.0
+County,After Tuning (Best Selected),Agglomerative_ward_k2,Agglomerative,"k=2, linkage=ward",2,6,True,0.40686974382358493,1.21492435463349,14.18658517518802,0.6572168429121678,0.1500875060049196,0.0865590773923639
+Division,Before Tuning (Baseline),KMeans_k3_ninit5,KMeans,"k=3, n_init=5",3,1,False,0.39630944201854806,0.7474225313477478,42.380293169310164,0.7745416044842861,0.0,0.0
+Division,After Tuning (Best Selected),Agglomerative_ward_k2,Agglomerative,"k=2, linkage=ward",2,26,True,0.38865395035606903,1.019821791494555,52.93735483701106,0.74074487032993,-0.00765549166247903,-0.033796734154356134
+Utility,Before Tuning (Baseline),KMeans_k3_ninit5,KMeans,"k=3, n_init=5",3,1,False,0.15349322018434997,0.856588539755479,2.8050748641528096,0.5150751124450788,0.0,0.0
+Utility,After Tuning (Best Selected),KMeans_k3_init50,KMeans,"k=3, n_init=50",3,2,True,0.18048289241996487,0.9856289941426907,2.988451295391369,0.5115672475403268,0.02698967223561491,-0.003507864904751967

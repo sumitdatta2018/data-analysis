@@ -1,0 +1,101 @@
+{
+  "generated_at_utc": "2026-11-30T02:51:13.586855+00:00",
+  "input_file": "cleaned_solar_energy_data.csv",
+  "output_dir": "artifacts/solar_siting_full",
+  "sunlight_col": null,
+  "score_weights": {
+    "yield_score": 0.4,
+    "dc_ac_fit_score": 0.2,
+    "scale_score": 0.25,
+    "storage_and_activity_score": 0.15
+  },
+  "levels": {
+    "Zip": {
+      "areas_evaluated": 1728,
+      "selected_model": "MiniBatchKMeans_k2_b256",
+      "top_strategic_area": "13627",
+      "top_siting_score": 67.37,
+      "top_areas": [
+        "13627",
+        "14885",
+        "13622",
+        "14711",
+        "12959",
+        "10314",
+        "11704",
+        "10990",
+        "12550",
+        "12180"
+      ]
+    },
+    "City/Town": {
+      "areas_evaluated": 3009,
+      "selected_model": "GMM_k2_tied",
+      "top_strategic_area": "Sangerfield",
+      "top_siting_score": 62.8,
+      "top_areas": [
+        "Sangerfield",
+        "hilton",
+        "Tioga",
+        "Lapeer",
+        "Torrey",
+        "Pike",
+        "DEKALB JUNCTION",
+        "Greece",
+        "Delaware",
+        "Ogden"
+      ]
+    },
+    "County": {
+      "areas_evaluated": 62,
+      "selected_model": "Agglomerative_ward_k2",
+      "top_strategic_area": "Dutchess",
+      "top_siting_score": 73.68,
+      "top_areas": [
+        "Dutchess",
+        "Orange",
+        "Ulster",
+        "Steuben",
+        "Lewis",
+        "Columbia",
+        "Yates",
+        "Oneida",
+        "Sullivan",
+        "Chenango"
+      ]
+    },
+    "Division": {
+      "areas_evaluated": 110,
+      "selected_model": "Agglomerative_ward_k2",
+      "top_strategic_area": "027-Malone",
+      "top_siting_score": 64.36,
+      "top_areas": [
+        "027-Malone",
+        "EAST",
+        "007-Angola",
+        "022-Carthage",
+        "019-Herkimer",
+        "015-Oswego",
+        "040-Warrensburg",
+        "Unknown",
+        "Newburgh",
+        "033-Hudson"
+      ]
+    },
+    "Utility": {
+      "areas_evaluated": 7,
+      "selected_model": "KMeans_k3_init50",
+      "top_strategic_area": "National Grid",
+      "top_siting_score": 77.74,
+      "top_areas": [
+        "National Grid",
+        "NYSEG",
+        "Central Hudson",
+        "O&R",
+        "PSEGLI",
+        "RGE",
+        "Con Ed"
+      ]
+    }
+  }
+}

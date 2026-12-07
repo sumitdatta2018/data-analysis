@@ -1,0 +1,48 @@
+Geography_Level,Rank_In_Level,Strategic_Area,Siting_Suitability_Score,Priority_Tier,Yield_Cluster,Specific_Yield_kWh_kWdc,Mean_Project_kWdc,Total_kWdc,Total_Production_kWh,Storage_Share,DC_AC_Ratio
+Utility,1,National Grid,77.74,Tier 1 - Priority Target,1,1173.8,69.1,1823486.8,2140480498.0,0.014,1.335
+Utility,2,NYSEG,75.9,Tier 1 - Priority Target,1,1173.8,70.2,826818.4,970550131.0,0.037,1.335
+Utility,3,Central Hudson,74.98,Tier 1 - Priority Target,2,1173.8,25.4,383958.5,450707127.0,0.034,1.281
+County,1,Dutchess,73.68,Tier 1 - Priority Target,1,1173.8,20.7,126422.8,148401012.0,0.032,1.262
+County,2,Orange,72.51,Tier 1 - Priority Target,1,1173.8,30.8,288034.8,338107160.0,0.038,1.302
+County,3,Ulster,71.38,Tier 1 - Priority Target,1,1173.8,24.6,130439.5,153115367.0,0.038,1.275
+County,4,Steuben,71.34,Tier 1 - Priority Target,1,1173.8,207.8,48834.1,57323369.0,0.064,1.358
+County,5,Lewis,70.5,Tier 1 - Priority Target,1,1173.8,531.3,53128.7,62364633.0,0.04,1.374
+County,6,Columbia,70.48,Tier 1 - Priority Target,1,1173.8,53.0,78290.5,91900544.0,0.051,1.323
+County,7,Yates,70.29,Tier 1 - Priority Target,1,1173.8,214.8,41672.2,48916525.0,0.057,1.365
+County,8,Oneida,69.79,Tier 1 - Priority Target,1,1173.8,118.8,106416.8,124916314.0,0.036,1.357
+County,9,Sullivan,69.17,Tier 1 - Priority Target,1,1173.8,58.0,55002.1,64563545.0,0.058,1.334
+County,10,Chenango,68.81,Tier 1 - Priority Target,1,1173.8,190.5,38862.1,45617729.0,0.059,1.362
+Utility,4,O&R,67.42,Tier 1 - Priority Target,2,1173.8,21.2,256724.9,301353865.0,0.03,1.275
+Zip,1,13627,67.37,Tier 1 - Priority Target,1,1173.8,6118.0,18354.0,21544659.0,0.0,1.38
+Zip,2,14885,66.93,Tier 1 - Priority Target,1,1173.8,6900.0,13800.0,16198992.0,0.0,1.38
+Utility,5,PSEGLI,66.77,Tier 1 - Priority Target,0,1173.8,11.1,940392.4,1103864054.0,0.022,1.199
+Zip,3,13622,65.53,Tier 1 - Priority Target,1,1173.8,1688.0,32072.7,37648154.0,0.263,1.379
+Zip,4,14711,65.33,Tier 1 - Priority Target,1,1173.8,3947.0,27629.2,32432319.0,0.0,1.38
+Utility,6,RGE,65.17,Tier 1 - Priority Target,2,1173.8,102.8,294472.9,345663301.0,0.02,1.347
+Zip,5,12959,65.14,Tier 1 - Priority Target,1,1173.8,2364.7,16553.2,19430830.0,0.0,1.38
+Zip,6,10314,64.78,Tier 2 - Secondary Target,1,1173.8,17.9,43231.1,50745328.0,0.0,1.272
+Zip,7,11704,64.48,Tier 2 - Secondary Target,1,1173.8,14.0,26984.5,31675305.0,0.008,1.257
+Division,1,027-Malone,64.36,Tier 2 - Secondary Target,1,1174.0,9.9,79.5,93323.0,0.25,1.17
+Zip,8,10990,64.25,Tier 2 - Secondary Target,1,1173.8,16.3,12053.7,14149137.0,0.192,1.242
+Zip,9,12550,63.9,Tier 2 - Secondary Target,1,1173.8,18.8,20632.9,24219796.0,0.02,1.235
+Zip,10,12180,63.89,Tier 2 - Secondary Target,1,1173.8,49.7,29459.5,34580810.0,0.012,1.301
+City/Town,1,Sangerfield,62.8,Tier 2 - Secondary Target,1,1173.8,6900.0,6900.0,8099496.0,1.0,1.38
+City/Town,2,hilton,58.17,Tier 2 - Secondary Target,0,1177.1,1.4,1.4,1648.0,0.0,1.167
+Division,2,EAST,58.0,Tier 2 - Secondary Target,1,1174.0,8.8,8.8,10355.0,0.0,1.17
+City/Town,3,Tioga,57.52,Tier 2 - Secondary Target,1,1173.8,6121.1,30605.6,35926124.0,0.0,1.38
+City/Town,4,Lapeer,56.93,Tier 2 - Secondary Target,1,1173.8,6900.0,20700.0,24298488.0,0.0,1.38
+City/Town,5,Torrey,56.87,Tier 2 - Secondary Target,1,1173.8,6720.1,20160.4,23665107.0,0.0,1.38
+City/Town,6,Pike,56.48,Tier 2 - Secondary Target,1,1173.8,4411.9,17647.4,20715270.0,0.0,1.38
+City/Town,7,DEKALB JUNCTION,55.84,Tier 2 - Secondary Target,1,1173.8,5520.0,11040.0,12959194.0,0.0,1.38
+City/Town,8,Greece,55.71,Tier 2 - Secondary Target,1,1173.8,3531.0,10592.9,12434382.0,0.0,1.374
+City/Town,9,Delaware,55.52,Tier 2 - Secondary Target,1,1173.8,2760.0,11040.0,12959192.0,0.0,1.38
+City/Town,10,Ogden,55.37,Tier 2 - Secondary Target,1,1173.8,3214.5,9643.4,11319856.0,0.0,1.38
+Division,3,007-Angola,51.99,Tier 2 - Secondary Target,1,1174.0,10.9,467.9,549271.0,0.023,1.172
+Division,4,022-Carthage,50.5,Tier 2 - Secondary Target,1,1173.9,9.5,85.5,100395.0,0.222,1.17
+Division,5,019-Herkimer,50.32,Tier 2 - Secondary Target,1,1173.9,9.9,29.8,35030.0,0.333,1.17
+Division,6,015-Oswego,48.06,Tier 2 - Secondary Target,1,1173.9,15.8,237.4,278643.0,0.067,1.175
+Division,7,040-Warrensburg,47.73,Tier 2 - Secondary Target,1,1173.9,12.5,287.9,337942.0,0.261,1.17
+Division,8,Unknown,47.0,Tier 2 - Secondary Target,0,1173.8,14.5,1233017.7,1447359356.0,0.022,1.237
+Division,9,Newburgh,45.75,Tier 2 - Secondary Target,0,1173.8,22.4,106374.6,124867533.0,0.029,1.268
+Division,10,033-Hudson,45.38,Tier 2 - Secondary Target,1,1173.9,17.4,1980.3,2324666.0,0.184,1.176
+Utility,7,Con Ed,30.4,Tier 3 - Lower Priority,0,1173.8,10.7,692037.3,812314537.0,0.007,1.201

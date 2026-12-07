@@ -1,0 +1,6 @@
+Geography_Level,Top_Strategic_Area,Siting_Suitability_Score,Areas_Evaluated,Selected_Model
+Zip,13627,67.37,1728,MiniBatchKMeans_k2_b256
+City/Town,Sangerfield,62.8,3009,GMM_k2_tied
+County,Dutchess,73.68,62,Agglomerative_ward_k2
+Division,027-Malone,64.36,110,Agglomerative_ward_k2
+Utility,National Grid,77.74,7,KMeans_k3_init50

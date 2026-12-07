@@ -1,0 +1,3 @@
+stage,candidate,model_family,params,k,min_cluster_size,valid_size,silhouette,davies_bouldin,calinski_harabasz,balanced_score,delta_silhouette,delta_balanced_score
+Before Tuning (Baseline),KMeans_k3_ninit5,KMeans,"k=3, n_init=5",3,7,True,0.2567822378186653,1.326125252379225,15.839186319832816,0.5706577655198039,0.0,0.0
+After Tuning (Best Selected),Agglomerative_ward_k2,Agglomerative,"k=2, linkage=ward",2,6,True,0.40686974382358493,1.21492435463349,14.18658517518802,0.6572168429121678,0.1500875060049196,0.0865590773923639

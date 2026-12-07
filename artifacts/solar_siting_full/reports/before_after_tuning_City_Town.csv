@@ -1,0 +1,3 @@
+stage,candidate,model_family,params,k,min_cluster_size,valid_size,silhouette,davies_bouldin,calinski_harabasz,balanced_score,delta_silhouette,delta_balanced_score
+Before Tuning (Baseline),KMeans_k3_ninit5,KMeans,"k=3, n_init=5",3,299,True,0.27920912193170083,1.221464761916847,847.4710733042438,0.7935566463045627,0.0,0.0
+After Tuning (Best Selected),GMM_k2_tied,GMM,"k=2, cov=tied",2,318,True,0.54708334297559,1.0599910806943627,943.8217826717074,0.957092825380794,0.2678742210438892,0.1635361790762313
